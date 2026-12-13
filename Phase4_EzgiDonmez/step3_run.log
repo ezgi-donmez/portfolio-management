@@ -1,0 +1,60 @@
+targets v1.1
+targets v2
+targets v2_floor
+targets floor_only
+targets v2_us_only
+run v1.1
+run v1.1 + sleeve
+run v1.1 + band 2pt
+run v1.1 + sleeve + band 2pt
+run v1.1 + sleeve + band 1pt
+run v2 + sleeve + band 2pt
+run v2 floor + sleeve + band 2pt
+run floor only + sleeve + band 2pt (added to complete the grid)
+run v2 US only (post hoc)
+run v2 US only + sleeve + band 2pt (post hoc)
+PASS Step 3 targets respect the rules: 130 targets: sum 1, no negative weight, asset cap 15%; the algorithm part keeps each market at 20% to 50%; the sleeve only adds money market funds
+PASS Policy off reproduces v1.1: v1.1 through the policy simulator: 1.580982%
+PASS No borrowing: lowest TRY cash after any rebalancing 0.00 TRY
+PASS Accounting identity: max daily accounting error 8.11e-08 TRY
+PASS Sleeve invests the cash: average TRY cash: v1.1 42.7%, with sleeve 0.0%
+                                                  portfolio  post_hoc  cumulative_return  annualised_volatility  max_drawdown_daily  avg_weekly_turnover  costs_pct_capital  avg_weight_cash  contrib_tr_assets  contrib_us_assets_usd  contrib_currency
+                                                       v1.1     False             0.0158                 0.0201             -0.0056               0.7896             0.0085           0.4266             0.0222                -0.0141            0.0162
+                                              v1.1 + sleeve     False             0.0616                 0.0244             -0.0033               0.8751             0.0086           0.0003             0.0680                -0.0143            0.0165
+                                            v1.1 + band 2pt     False             0.0189                 0.0202             -0.0059               0.7328             0.0083           0.4365             0.0211                -0.0100            0.0161
+                                   v1.1 + sleeve + band 2pt     False             0.0678                 0.0208             -0.0034               0.7861             0.0083           0.0207             0.0689                -0.0092            0.0164
+                                   v1.1 + sleeve + band 1pt     False             0.0618                 0.0252             -0.0032               0.8425             0.0086           0.0030             0.0687                -0.0146            0.0164
+                                     v2 + sleeve + band 2pt     False             0.0664                 0.0272             -0.0053               0.7731             0.0082           0.0188             0.0656                -0.0075            0.0165
+                               v2 floor + sleeve + band 2pt     False             0.0784                 0.0197             -0.0028               0.7196             0.0068           0.0224             0.0727                -0.0035            0.0159
+floor only + sleeve + band 2pt (added to complete the grid)      True             0.0728                 0.0240             -0.0053               0.7598             0.0080           0.0237             0.0654                -0.0007            0.0160
+                                      v2 US only (post hoc)      True             0.0295                 0.0186             -0.0069               0.7826             0.0084           0.4262             0.0223                -0.0007            0.0164
+                  v2 US only + sleeve + band 2pt (post hoc)      True             0.0685                 0.0255             -0.0040               0.7728             0.0085           0.0153             0.0687                -0.0086            0.0169
+                                        equal_weight_weekly     False             0.0630                 0.0598             -0.0157               0.0221             0.0028           0.0000             0.0045                 0.0182            0.0431
+                                               buy_and_hold     False             0.0644                 0.0583             -0.0151               0.0000             0.0026          -0.0000             0.0047                 0.0192            0.0431
+                                          money_market_only     False             0.0947                 0.0085              0.0000               0.0069             0.0000           0.0000             0.0947                 0.0000            0.0000
+block                                                       development      fold 1      fold 2      fold 3
+first_decision                                               2026-06-29  2026-07-27  2026-08-17  2026-09-07
+last_valuation                                               2026-07-24  2026-08-14  2026-09-04  2026-09-25
+weeks                                                                 4           3           3           3
+v1.1                                                            0.00455    0.011566    0.001356   -0.001707
+v1.1 + sleeve                                                  0.017283    0.024443    0.011734    0.006895
+v1.1 + band 2pt                                                 0.00691    0.012179    0.002027   -0.002307
+v1.1 + sleeve + band 2pt                                       0.019494    0.024597    0.011945    0.010192
+v1.1 + sleeve + band 1pt                                       0.016566    0.024614     0.01246    0.006902
+v2 + sleeve + band 2pt                                         0.023276    0.024008    0.014506     0.00313
+v2 floor + sleeve + band 2pt                                   0.026117    0.025546    0.014284    0.010296
+floor only + sleeve + band 2pt (added to complete the grid)    0.023386    0.028154    0.016636    0.002857
+v2 US only (post hoc)                                          0.013067    0.011889    0.003364    0.000919
+v2 US only + sleeve + band 2pt (post hoc)                      0.024071    0.023651    0.012639    0.006546
+equal_weight_weekly                                            0.005264    0.044027    0.014429   -0.001565
+buy_and_hold                                                   0.005642    0.043503    0.014883   -0.000549
+money_market_only                                               0.02616    0.022401    0.022516    0.020473
+                                                             assets_held_by_band  weight_not_traded
+variant                                                                                            
+floor only + sleeve + band 2pt (added to complete the grid)                8.462              0.078
+v1.1 + band 2pt                                                            4.154              0.042
+v1.1 + sleeve + band 1pt                                                   4.231              0.019
+v1.1 + sleeve + band 2pt                                                   7.385              0.073
+v2 + sleeve + band 2pt                                                     9.385              0.094
+v2 US only + sleeve + band 2pt (post hoc)                                  8.385              0.085
+v2 floor + sleeve + band 2pt                                               9.538              0.097

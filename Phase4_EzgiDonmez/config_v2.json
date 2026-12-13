@@ -1,0 +1,30 @@
+{
+  "version": "v2-candidate-rules",
+  "portfolio_rules": {
+    "market_floor": 0.20,
+    "market_total_ceiling": "1 - market_floor of the other market (0.80)",
+    "risky_budget_per_market": [0.20, 0.50],
+    "asset_cap": 0.15,
+    "cash_substitutes_count_toward": {"TR money market funds": "TR", "US T-bill ETFs": "US"},
+    "note": "The algorithm's risky budget stays 20%-50% per market as in v1.1. Money left over goes to cash substitutes instead of idle TRY cash, so a market total can exceed 50% but never 80%, and each market always holds at least 20%. These are my own limits; they will be replaced by the instructor's common limits when announced."
+  },
+  "cash_sleeve": {
+    "try_instruments": "eligible TR funds with 'PARA PİYASASI' in the name, fund value >= 100 million TRY, ranked by 12-week return",
+    "usd_instruments": "eligible US T-bill ETFs (cash benchmark name rule), ranked by median daily dollar volume over 12 weeks",
+    "min_funds": 3,
+    "policies": {
+      "try": "whole sleeve in TRY money market funds",
+      "switch": "USD T-bill ETFs if their 4-week return in TRY (USD return x USD/TRY change) beat the median TRY money market fund over the same 4 weeks, or if USD/TRY rose more than 2% in the last week; otherwise TRY. USD/TRY is read on or before the Friday cutoff.",
+      "split_70_30": "70% of the sleeve in TRY money market funds, 30% in USD T-bill ETFs"
+    }
+  },
+  "no_trade_band": 0.02,
+  "selection_candidates": {
+    "A_v1.1": "v1.1 selection unchanged",
+    "B_info_floor": "v2 information score (weight 0.25) + liquidity floor (US $100k/day, TR 100 million TRY)",
+    "C_short_2w": "v1.1 with a 2-week short window instead of 4",
+    "D_buffer_9": "v1.1, but a held asset keeps its seat while it ranks in its market's top 9 by score"
+  },
+  "selection_rule": "walk-forward as in Phase 3: first 4 decisions use A_v1.1 with the TRY sleeve, then every 3 decisions the candidate with the highest past net growth is chosen; for the competition start the same rule is applied to all 13 weeks",
+  "declared": "2026-11-28, before any of the step 4 runs"
+}

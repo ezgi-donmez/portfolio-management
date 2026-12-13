@@ -1,0 +1,16 @@
+{
+  "Data/Raw/tr/Fon_Verileri_CSV_Tum_Veri_2026-10-09_eylul_borsa.csv": "0e4863fc149e29de9a0058177fb672c4215338a500cb536629d85a55fcbe7d3b",
+  "Data/Raw/tr/Fon_Verileri_CSV_Tum_Veri_2026-10-09_eylul_menkul.csv": "8f637c2f6747be30ccd648851264ddbacffc20f4f6d8786fe57be7678a4661ed",
+  "Data/Raw/tr/Fon_Verileri_CSV_Tum_Veri_2026-10-10_agustos_borsa.csv": "d4725206f24f4b5a1ba6d4e137008bbc8f2f3aaa53625684b5c0beb56b8467eb",
+  "Data/Raw/tr/Fon_Verileri_CSV_Tum_Veri_2026-10-10_agustos_menkul.csv": "e19fdce7ff66c4c571c0e428d98f7715b7eaa54fdb513e5e374dc22f23d03eda",
+  "Data/Raw/tr/Fon_Verileri_CSV_Tum_Veri_2026-10-10_haziran_borsa.csv": "843e922d2aca419fe9a674c0173aa92bcf11092c83a6185ee06a2310a679cda3",
+  "Data/Raw/tr/Fon_Verileri_CSV_Tum_Veri_2026-10-10_haziran_menkul.csv": "9fec995ac6b7cdd26bd77b09a7531a179e8881094be98ed92bae89f59a692e72",
+  "Data/Raw/tr/Fon_Verileri_CSV_Tum_Veri_2026-10-10_may\u0131s_borsa.csv": "747e04a9b362779b9f86bf4f875501a28d1c564373304856aa54906fa053acd3",
+  "Data/Raw/tr/Fon_Verileri_CSV_Tum_Veri_2026-10-10_may\u0131s_menkul.csv": "64b86f938f4cb5d589818eccb24ef57e7b1ed8eb41cdf04ab15c41f661f9f839",
+  "Data/Raw/tr/Fon_Verileri_CSV_Tum_Veri_2026-10-10_nisan_borsa.csv": "1d2aaaf60bd71b388d59689439f594f1ebcac130f25995694cc5559c38c63dc1",
+  "Data/Raw/tr/Fon_Verileri_CSV_Tum_Veri_2026-10-10_nisan_menkul.csv": "ab53b3fbdb646a8d38fe2d4cf2529932f9a40649f1a3d6ef4718d20ac694d0f1",
+  "Data/Raw/tr/Fon_Verileri_CSV_Tum_Veri_2026-10-10_temmuz_borsa.csv": "51508e4b605673a2b6ae444b5960de7dd930309fe4348d829715f537651f9ec8",
+  "Data/Raw/tr/Fon_Verileri_CSV_Tum_Veri_2026-10-10_temmuz_menkul.csv": "017128660461fb8e3a68e16e627c7464bafff41c408e917f9023ea07d9719e09",
+  "Data/Raw/us/us_etf_daily_2026-04-01_2026-10-01.csv": "5bc60faf1f1bc570f3b0a2a477fbc8eba2da3afb3aba2f27465c4d603514df90",
+  "Data/Processed/instruments.csv": "4faf4aa68fb9665da064510815885f0ddc575ee01e8ecf755f2c23fc622d8c2c"
+}

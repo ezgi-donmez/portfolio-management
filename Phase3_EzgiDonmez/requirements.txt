@@ -1,0 +1,5 @@
+numpy
+pandas
+matplotlib
+threadpoolctl
+# Versions used for the results: see results/environment.json

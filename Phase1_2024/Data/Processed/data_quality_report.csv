@@ -1,0 +1,42 @@
+﻿fund_type,source_file,first_date,last_date,trading_days,funds,rows,looks_incomplete,section,market,step,reason,removed,remaining
+BYF,Fon_Verileri_CSV_Tum_Veri_2026-12-10_borsa_ekim_2023.csv,2023-10-02,2023-11-01,23.0,20.0,460.0,False,tr_file_coverage,,,,,
+BYF,Fon_Verileri_CSV_Tum_Veri_2026-12-10_borsa_kasım_2023.csv,2023-11-01,2023-12-01,23.0,20.0,460.0,False,tr_file_coverage,,,,,
+BYF,Fon_Verileri_CSV_Tum_Veri_2026-12-10_borsa_aralık_2023.csv,2023-12-01,2023-12-29,21.0,20.0,420.0,False,tr_file_coverage,,,,,
+BYF,Fon_Verileri_CSV_Tum_Veri_2026-12-10_borsa_ocak_2024.csv,2024-01-02,2024-02-01,23.0,20.0,460.0,False,tr_file_coverage,,,,,
+BYF,Fon_Verileri_CSV_Tum_Veri_2026-12-10_borsa_şubat_2024.csv,2024-02-01,2024-03-01,22.0,20.0,440.0,False,tr_file_coverage,,,,,
+BYF,Fon_Verileri_CSV_Tum_Veri_2026-12-10_borsa_mart_2024.csv,2024-03-01,2024-04-01,22.0,20.0,440.0,False,tr_file_coverage,,,,,
+BYF,Fon_Verileri_CSV_Tum_Veri_2026-12-10_borsa_nisan_2024.csv,2024-04-01,2024-04-30,18.0,20.0,360.0,False,tr_file_coverage,,,,,
+BYF,Fon_Verileri_CSV_Tum_Veri_2026-12-10_borsa_mayıs_2024.csv,2024-05-02,2024-05-31,22.0,20.0,440.0,False,tr_file_coverage,,,,,
+BYF,Fon_Verileri_CSV_Tum_Veri_2026-12-10_borsa_haziran_2024.csv,2024-06-03,2024-07-01,18.0,20.0,360.0,False,tr_file_coverage,,,,,
+BYF,Fon_Verileri_CSV_Tum_Veri_2026-12-10_borsa_temmuz_2024.csv,2024-07-01,2024-08-01,23.0,21.0,471.0,False,tr_file_coverage,,,,,
+BYF,Fon_Verileri_CSV_Tum_Veri_2026-12-10_borsa_ağustos_2024.csv,2024-08-01,2024-08-29,21.0,21.0,441.0,False,tr_file_coverage,,,,,
+BYF,Fon_Verileri_CSV_Tum_Veri_2026-12-10_borsa_eylül_2024.csv,2024-09-02,2024-10-01,22.0,22.0,484.0,False,tr_file_coverage,,,,,
+BYF,Fon_Verileri_CSV_Tum_Veri_2026-12-10_borsa_ekim_2024.csv,2024-10-01,2024-11-01,23.0,22.0,506.0,False,tr_file_coverage,,,,,
+BYF,Fon_Verileri_CSV_Tum_Veri_2026-12-10_borsa_kasım_2024.csv,2024-11-01,2024-11-29,21.0,22.0,462.0,False,tr_file_coverage,,,,,
+BYF,Fon_Verileri_CSV_Tum_Veri_2026-12-10_borsa_aralık_2024.csv,2024-12-02,2024-12-31,22.0,22.0,484.0,False,tr_file_coverage,,,,,
+YAT,Fon_Verileri_CSV_Tum_Veri_2026-12-10_menkul_ekim_2023.csv,2023-10-02,2023-11-01,23.0,1208.0,27530.0,False,tr_file_coverage,,,,,
+YAT,Fon_Verileri_CSV_Tum_Veri_2026-12-10_menkul_kasım_2023.csv,2023-11-01,2023-12-01,23.0,1234.0,28086.0,False,tr_file_coverage,,,,,
+YAT,Fon_Verileri_CSV_Tum_Veri_2026-12-10_menkul_aralık_2023.csv,2023-12-01,2023-12-29,21.0,1254.0,26105.0,False,tr_file_coverage,,,,,
+YAT,Fon_Verileri_CSV_Tum_Veri_2026-12-10_menkul_ocak_2024.csv,2024-01-02,2024-02-01,23.0,1282.0,29127.0,False,tr_file_coverage,,,,,
+YAT,Fon_Verileri_CSV_Tum_Veri_2026-12-10_menkul_şubat_2024.csv,2024-02-01,2024-03-01,22.0,1299.0,28419.0,False,tr_file_coverage,,,,,
+YAT,Fon_Verileri_CSV_Tum_Veri_2026-12-10_menkul_mart_2024.csv,2024-03-01,2024-04-01,22.0,1320.0,28804.0,False,tr_file_coverage,,,,,
+YAT,Fon_Verileri_CSV_Tum_Veri_2026-12-10_menkul_nisan_2024.csv,2024-04-01,2024-04-30,18.0,1356.0,23977.0,False,tr_file_coverage,,,,,
+YAT,Fon_Verileri_CSV_Tum_Veri_2026-12-10_menkul_mayıs_2024.csv,2024-05-02,2024-05-31,22.0,1376.0,30017.0,False,tr_file_coverage,,,,,
+YAT,Fon_Verileri_CSV_Tum_Veri_2026-12-10_menkul_haziran_2024.csv,2024-06-03,2024-07-01,18.0,1390.0,24906.0,False,tr_file_coverage,,,,,
+YAT,Fon_Verileri_CSV_Tum_Veri_2026-12-10_menkul_temmuz_2024.csv,2024-07-01,2024-08-01,23.0,1417.0,32303.0,False,tr_file_coverage,,,,,
+YAT,Fon_Verileri_CSV_Tum_Veri_2026-12-10_menkul_ağustos_2024.csv,2024-08-01,2024-08-29,21.0,1446.0,30088.0,False,tr_file_coverage,,,,,
+YAT,Fon_Verileri_CSV_Tum_Veri_2026-12-10_menkul_eylül_2024.csv,2024-09-02,2024-10-01,22.0,1470.0,32128.0,False,tr_file_coverage,,,,,
+YAT,Fon_Verileri_CSV_Tum_Veri_2026-12-10_menkul_ekim_2024.csv,2024-10-01,2024-11-01,23.0,1489.0,34037.0,False,tr_file_coverage,,,,,
+YAT,Fon_Verileri_CSV_Tum_Veri_2026-12-10_menkul_kasım_2024.csv,2024-11-01,2024-11-29,21.0,1496.0,31317.0,False,tr_file_coverage,,,,,
+YAT,Fon_Verileri_CSV_Tum_Veri_2026-12-10_menkul_aralık_2024.csv,2024-12-02,2024-12-31,22.0,1515.0,33040.0,False,tr_file_coverage,,,,,
+,,,,,,,,eligibility_funnel,TR,all funds in the exports,,0.0,1542.0
+,,,,,,,,eligibility_funnel,TR,not a private fund (ÖZEL),"access: only for specific investors, a normal investor cannot buy it",425.0,1117.0
+,,,,,,,,eligibility_funnel,TR,not a hedge fund (SERBEST),access: only for qualified investors,557.0,560.0
+,,,,,,,,eligibility_funnel,TR,coverage >= 98%,data: not enough prices to simulate over the window,107.0,453.0
+,,,,,,,,eligibility_funnel,TR,no zero/invalid prices,data: a zero or missing price is not a real price,0.0,453.0
+,,,,,,,,eligibility_funnel,TR,no daily jump > 25%,data: such a jump is almost always a price error or reset,1.0,452.0
+,,,,,,,,eligibility_funnel,US,all ETFs in the download,,0.0,3535.0
+,,,,,,,,eligibility_funnel,US,not leveraged / inverse,project rule: no short selling or borrowing,278.0,3257.0
+,,,,,,,,eligibility_funnel,US,coverage >= 98%,data: not enough prices to simulate over the window,692.0,2565.0
+,,,,,,,,eligibility_funnel,US,no daily jump > 40%,data: such a jump is almost always a price error or split,4.0,2561.0
+,,,,,,,,eligibility_funnel,US,traded on all of the first 20 days,tradability: with zero volume the close is not an executable price,347.0,2214.0

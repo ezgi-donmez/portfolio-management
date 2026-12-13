@@ -1,0 +1,60 @@
+selection targets done
+run A_v1.1 | try
+run A_v1.1 | switch
+run A_v1.1 | split_70_30
+run B_info_floor | try
+run B_info_floor | switch
+run B_info_floor | split_70_30
+run C_short_2w | try
+run C_short_2w | switch
+run C_short_2w | split_70_30
+run D_buffer_9 | try
+run D_buffer_9 | switch
+run D_buffer_9 | split_70_30
+PASS v2 rules hold: 156 targets: sum 1, no negative weight, asset cap 15%, algorithm part 20%-50% per market, market totals 20%-80%, sleeve adds only money market funds and T-bill ETFs
+PASS Matches step 3: v1.1 + TRY sleeve + band: step 3 6.7822%, step 4 6.7822%
+PASS Buffer has no effect at the first decision: nothing is held yet on 29 Jun, so D equals A
+PASS Switch rule uses only past exchange rates: USD/TRY x3 after the 10 Aug cutoff: identical switch inputs
+PASS No borrowing: lowest TRY cash after any rebalancing 0.00 TRY
+PASS Accounting identity: max daily accounting error 8.11e-08 TRY
+                 portfolio  cumulative_return  annualised_volatility  max_drawdown_daily  avg_weekly_turnover  costs_pct_capital  avg_weight_cash  sleeve_usd_share_avg  contrib_currency
+              A_v1.1 | try             0.0678                 0.0208             -0.0034               0.7861             0.0083           0.0207                   0.0            0.0164
+           A_v1.1 | switch             0.0678                 0.0208             -0.0034               0.7861             0.0083           0.0207                   0.0            0.0164
+      A_v1.1 | split_70_30             0.0614                 0.0204             -0.0035               0.7493             0.0084           0.0283                   0.3            0.0229
+        B_info_floor | try             0.0784                 0.0197             -0.0028               0.7196             0.0068           0.0224                   0.0            0.0159
+     B_info_floor | switch             0.0784                 0.0197             -0.0028               0.7196             0.0068           0.0224                   0.0            0.0159
+B_info_floor | split_70_30             0.0698                 0.0191             -0.0030               0.7043             0.0071           0.0353                   0.3            0.0224
+          C_short_2w | try             0.0767                 0.0207             -0.0030               0.8555             0.0085           0.0237                   0.0            0.0145
+       C_short_2w | switch             0.0767                 0.0207             -0.0030               0.8555             0.0085           0.0237                   0.0            0.0145
+  C_short_2w | split_70_30             0.0687                 0.0202             -0.0030               0.8005             0.0087           0.0501                   0.3            0.0206
+          D_buffer_9 | try             0.0604                 0.0293             -0.0072               0.6801             0.0075           0.0237                   0.0            0.0163
+       D_buffer_9 | switch             0.0604                 0.0293             -0.0072               0.6801             0.0075           0.0237                   0.0            0.0163
+  D_buffer_9 | split_70_30             0.0548                 0.0281             -0.0074               0.6447             0.0076           0.0214                   0.3            0.0227
+              walk_forward             0.0705                 0.0175             -0.0023               0.7749             0.0074           0.0354                   NaN            0.0156
+ v1.1 (no sleeve, no band)             0.0158                 0.0201             -0.0056               0.7896             0.0085           0.4266                   NaN            0.0162
+       equal_weight_weekly             0.0630                 0.0598             -0.0157               0.0221             0.0028           0.0000                   NaN            0.0431
+              buy_and_hold             0.0644                 0.0583             -0.0151               0.0000             0.0026          -0.0000                   NaN            0.0431
+         money_market_only             0.0947                 0.0085              0.0000               0.0069             0.0000           0.0000                   NaN            0.0000
+fold_start  weeks_used last_week_used             chosen  chosen_past_growth  base_past_growth
+2026-07-27           4     2026-07-24 B_info_floor | try            0.026117          0.019494
+2026-08-17           7     2026-08-14 B_info_floor | try            0.052331          0.044571
+2026-09-07          10     2026-09-04 B_info_floor | try            0.067362          0.057049
+competition choice: B_info_floor | try
+block                       development  fold 1  fold 2  fold 3
+A_v1.1 | try                     0.0195  0.0246  0.0119  0.0102
+A_v1.1 | switch                  0.0195  0.0246  0.0119  0.0102
+A_v1.1 | split_70_30             0.0179  0.0223  0.0105  0.0095
+B_info_floor | try               0.0261  0.0255  0.0143  0.0103
+B_info_floor | switch            0.0261  0.0255  0.0143  0.0103
+B_info_floor | split_70_30       0.0229  0.0235  0.0132  0.0085
+C_short_2w | try                 0.0219  0.0272  0.0154  0.0101
+C_short_2w | switch              0.0219  0.0272  0.0154  0.0101
+C_short_2w | split_70_30         0.0191  0.0253  0.0140  0.0087
+D_buffer_9 | try                 0.0198  0.0265  0.0158 -0.0028
+D_buffer_9 | switch              0.0198  0.0265  0.0158 -0.0028
+D_buffer_9 | split_70_30         0.0183  0.0243  0.0142 -0.0029
+walk_forward                     0.0195  0.0247  0.0145  0.0101
+v1.1 (no sleeve, no band)        0.0046  0.0116  0.0014 -0.0017
+equal_weight_weekly              0.0053  0.0440  0.0144 -0.0016
+buy_and_hold                     0.0056  0.0435  0.0149 -0.0005
+money_market_only                0.0262  0.0224  0.0225  0.0205

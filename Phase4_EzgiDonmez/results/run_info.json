@@ -1,0 +1,61 @@
+{
+  "variants": {
+    "v1.1_price_only": "archived v1.1",
+    "v2_info": {
+      "info_weight": 0.25,
+      "us_min_dollar_volume": 0.0,
+      "tr_min_aum_try": 0.0,
+      "version": "phase4-price-plus-info-v2.0"
+    },
+    "v2_info_weight_0.5": {
+      "info_weight": 0.5,
+      "us_min_dollar_volume": 0.0,
+      "tr_min_aum_try": 0.0,
+      "version": "phase4-price-plus-info-v2.0"
+    },
+    "liquidity_floor_only": {
+      "info_weight": 0.0,
+      "us_min_dollar_volume": 100000.0,
+      "tr_min_aum_try": 100000000.0,
+      "version": "phase4-price-plus-info-v2.0"
+    },
+    "v2_info_plus_floor": {
+      "info_weight": 0.25,
+      "us_min_dollar_volume": 100000.0,
+      "tr_min_aum_try": 100000000.0,
+      "version": "phase4-price-plus-info-v2.0"
+    }
+  },
+  "sim_config": {
+    "initial_capital_try": 1000000.0,
+    "cost_us_etf": 0.001,
+    "cost_byf": 0.001,
+    "cost_tefas_fund": 0.0,
+    "cost_fx": 0.002,
+    "cash_policy": "zero",
+    "tefas_lag": 1,
+    "version": "phase3-sim-v1.1"
+  },
+  "seconds_per_decision": {
+    "v1.1_price_only": 0.05318129838465561,
+    "v2_info": 0.06717491638468906,
+    "v2_info_weight_0.5": 0.07002039953840722,
+    "liquidity_floor_only": 0.07436868615388029,
+    "v2_info_plus_floor": 0.07123173123069976
+  },
+  "decisions": [
+    "2026-06-29",
+    "2026-07-06",
+    "2026-07-13",
+    "2026-07-20",
+    "2026-07-27",
+    "2026-08-03",
+    "2026-08-10",
+    "2026-08-17",
+    "2026-08-24",
+    "2026-08-31",
+    "2026-09-07",
+    "2026-09-14",
+    "2026-09-21"
+  ]
+}

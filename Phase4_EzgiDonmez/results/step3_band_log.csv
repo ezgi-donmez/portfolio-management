@@ -1,0 +1,92 @@
+variant,,decision,assets_held_by_band,weight_not_traded
+v1.1 + band 2pt,0,2026-06-29,2,0.03787896181489908
+v1.1 + band 2pt,1,2026-07-06,3,0.039282142312414656
+v1.1 + band 2pt,2,2026-07-13,8,0.09608210037466744
+v1.1 + band 2pt,3,2026-07-20,3,0.030327318123072253
+v1.1 + band 2pt,4,2026-07-27,5,0.04952004383481153
+v1.1 + band 2pt,5,2026-08-03,7,0.061443266940894144
+v1.1 + band 2pt,6,2026-08-10,1,0.004501890740416695
+v1.1 + band 2pt,7,2026-08-17,4,0.03374397199478117
+v1.1 + band 2pt,8,2026-08-24,3,0.027602805728940916
+v1.1 + band 2pt,9,2026-08-31,3,0.03309169487916626
+v1.1 + band 2pt,10,2026-09-07,4,0.03974847092479902
+v1.1 + band 2pt,11,2026-09-14,4,0.025653146059489786
+v1.1 + band 2pt,12,2026-09-21,7,0.06988986120889665
+v1.1 + sleeve + band 2pt,0,2026-06-29,2,0.03787896181489908
+v1.1 + sleeve + band 2pt,1,2026-07-06,3,0.039239787869489756
+v1.1 + sleeve + band 2pt,2,2026-07-13,10,0.12104475051534651
+v1.1 + sleeve + band 2pt,3,2026-07-20,9,0.09177040790455353
+v1.1 + sleeve + band 2pt,4,2026-07-27,9,0.09439078597204678
+v1.1 + sleeve + band 2pt,5,2026-08-03,13,0.09933373469409912
+v1.1 + sleeve + band 2pt,6,2026-08-10,6,0.05422027924936039
+v1.1 + sleeve + band 2pt,7,2026-08-17,7,0.036965681388247934
+v1.1 + sleeve + band 2pt,8,2026-08-24,6,0.03222422816376801
+v1.1 + sleeve + band 2pt,9,2026-08-31,6,0.07012524593653038
+v1.1 + sleeve + band 2pt,10,2026-09-07,6,0.06026774502171475
+v1.1 + sleeve + band 2pt,11,2026-09-14,10,0.12060631860942679
+v1.1 + sleeve + band 2pt,12,2026-09-21,9,0.08654958422860616
+v1.1 + sleeve + band 1pt,0,2026-06-29,0,0.0
+v1.1 + sleeve + band 1pt,1,2026-07-06,1,0.005315262049797799
+v1.1 + sleeve + band 1pt,2,2026-07-13,4,0.02295541460216409
+v1.1 + sleeve + band 1pt,3,2026-07-20,2,0.0036391249752180874
+v1.1 + sleeve + band 1pt,4,2026-07-27,8,0.03140242048669304
+v1.1 + sleeve + band 1pt,5,2026-08-03,12,0.053675520878148975
+v1.1 + sleeve + band 1pt,6,2026-08-10,2,0.012245110238866236
+v1.1 + sleeve + band 1pt,7,2026-08-17,6,0.0201557102118889
+v1.1 + sleeve + band 1pt,8,2026-08-24,5,0.01945070827510392
+v1.1 + sleeve + band 1pt,9,2026-08-31,2,0.011807789322408634
+v1.1 + sleeve + band 1pt,10,2026-09-07,2,0.007943178705297357
+v1.1 + sleeve + band 1pt,11,2026-09-14,5,0.030933077511277936
+v1.1 + sleeve + band 1pt,12,2026-09-21,6,0.031291448728083954
+v2 + sleeve + band 2pt,0,2026-06-29,1,0.015452250664232236
+v2 + sleeve + band 2pt,1,2026-07-06,8,0.10041324300360426
+v2 + sleeve + band 2pt,2,2026-07-13,9,0.07337785898659421
+v2 + sleeve + band 2pt,3,2026-07-20,11,0.12398159395548547
+v2 + sleeve + band 2pt,4,2026-07-27,11,0.1353552241737983
+v2 + sleeve + band 2pt,5,2026-08-03,15,0.12000587286747741
+v2 + sleeve + band 2pt,6,2026-08-10,9,0.09789512761192495
+v2 + sleeve + band 2pt,7,2026-08-17,11,0.06737316749363699
+v2 + sleeve + band 2pt,8,2026-08-24,14,0.1103594978393581
+v2 + sleeve + band 2pt,9,2026-08-31,6,0.05843724412596869
+v2 + sleeve + band 2pt,10,2026-09-07,7,0.09614512899283031
+v2 + sleeve + band 2pt,11,2026-09-14,11,0.12279280909403308
+v2 + sleeve + band 2pt,12,2026-09-21,9,0.09644731053123655
+v2 floor + sleeve + band 2pt,0,2026-06-29,1,0.01703953495302343
+v2 floor + sleeve + band 2pt,1,2026-07-06,12,0.1334856432876828
+v2 floor + sleeve + band 2pt,2,2026-07-13,10,0.08082037433394954
+v2 floor + sleeve + band 2pt,3,2026-07-20,10,0.11420990910787525
+v2 floor + sleeve + band 2pt,4,2026-07-27,9,0.10490670941503145
+v2 floor + sleeve + band 2pt,5,2026-08-03,12,0.08844013466073292
+v2 floor + sleeve + band 2pt,6,2026-08-10,12,0.13787025488598642
+v2 floor + sleeve + band 2pt,7,2026-08-17,10,0.08649440383106569
+v2 floor + sleeve + band 2pt,8,2026-08-24,9,0.06559656695839954
+v2 floor + sleeve + band 2pt,9,2026-08-31,11,0.12898842458869142
+v2 floor + sleeve + band 2pt,10,2026-09-07,8,0.10073327637666284
+v2 floor + sleeve + band 2pt,11,2026-09-14,11,0.11053871023639572
+v2 floor + sleeve + band 2pt,12,2026-09-21,9,0.08974841579881537
+floor only + sleeve + band 2pt (added to complete the grid),0,2026-06-29,3,0.0510122381668435
+floor only + sleeve + band 2pt (added to complete the grid),1,2026-07-06,9,0.1101749386445079
+floor only + sleeve + band 2pt (added to complete the grid),2,2026-07-13,9,0.07689675251537535
+floor only + sleeve + band 2pt (added to complete the grid),3,2026-07-20,11,0.1123284353622212
+floor only + sleeve + band 2pt (added to complete the grid),4,2026-07-27,14,0.14014113352757218
+floor only + sleeve + band 2pt (added to complete the grid),5,2026-08-03,14,0.11373037971641145
+floor only + sleeve + band 2pt (added to complete the grid),6,2026-08-10,7,0.06974501858672398
+floor only + sleeve + band 2pt (added to complete the grid),7,2026-08-17,8,0.042510523961842274
+floor only + sleeve + band 2pt (added to complete the grid),8,2026-08-24,9,0.06262904112585695
+floor only + sleeve + band 2pt (added to complete the grid),9,2026-08-31,8,0.05989306321942161
+floor only + sleeve + band 2pt (added to complete the grid),10,2026-09-07,2,0.01220707822423145
+floor only + sleeve + band 2pt (added to complete the grid),11,2026-09-14,7,0.09462900192950513
+floor only + sleeve + band 2pt (added to complete the grid),12,2026-09-21,9,0.06457574459203849
+v2 US only + sleeve + band 2pt (post hoc),0,2026-06-29,1,0.018556221103708866
+v2 US only + sleeve + band 2pt (post hoc),1,2026-07-06,3,0.033315687590285206
+v2 US only + sleeve + band 2pt (post hoc),2,2026-07-13,9,0.10633813719030555
+v2 US only + sleeve + band 2pt (post hoc),3,2026-07-20,10,0.10846013669855602
+v2 US only + sleeve + band 2pt (post hoc),4,2026-07-27,12,0.13477013170520163
+v2 US only + sleeve + band 2pt (post hoc),5,2026-08-03,14,0.1171332907774635
+v2 US only + sleeve + band 2pt (post hoc),6,2026-08-10,8,0.09273068279063569
+v2 US only + sleeve + band 2pt (post hoc),7,2026-08-17,10,0.059555822020512676
+v2 US only + sleeve + band 2pt (post hoc),8,2026-08-24,9,0.08389671420329611
+v2 US only + sleeve + band 2pt (post hoc),9,2026-08-31,6,0.06255353945490691
+v2 US only + sleeve + band 2pt (post hoc),10,2026-09-07,7,0.07919392139681487
+v2 US only + sleeve + band 2pt (post hoc),11,2026-09-14,11,0.12443213427109662
+v2 US only + sleeve + band 2pt (post hoc),12,2026-09-21,9,0.08328004214364547

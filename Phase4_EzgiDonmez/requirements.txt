@@ -1,0 +1,4 @@
+numpy==2.2.6
+pandas==2.3.3
+# Python 3.10 was used for the results (see archive/v2_competition/MANIFEST.json).
+# phase3_backtest.py imports nothing else at module level; the Phase 3 figures need matplotlib.

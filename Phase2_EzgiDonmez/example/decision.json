@@ -1,0 +1,42 @@
+{
+  "market_stats": {
+    "TR": {
+      "eligible_assets": 732,
+      "selected_assets": 6,
+      "breadth": 0.0778688524590164,
+      "hurdle_short": 0.027854670826319428,
+      "hurdle_long": 0.09102357231609637,
+      "desired_budget": 0.22336065573770492,
+      "actual_budget": 0.22336065573770492,
+      "capacity_clipped": false,
+      "cash_benchmarks": 102
+    },
+    "US": {
+      "eligible_assets": 4205,
+      "selected_assets": 6,
+      "breadth": 0.28989298454221163,
+      "hurdle_short": 0.002698637094551204,
+      "hurdle_long": 0.008096753834460069,
+      "desired_budget": 0.2869678953626635,
+      "actual_budget": 0.2869678953626635,
+      "capacity_clipped": false,
+      "cash_benchmarks": 9
+    }
+  },
+  "decision_time": "2026-09-28T06:00:00+00:00",
+  "price_cutoff": "2026-09-25",
+  "config": {
+    "long_weeks": 12,
+    "short_weeks": 4,
+    "assets_per_market": 6,
+    "asset_cap": 0.15,
+    "market_floor": 0.2,
+    "market_ceiling": 0.5,
+    "annual_vol_floor": 0.05,
+    "correlation_penalty": 0.25,
+    "jump_tr": 0.25,
+    "jump_us": 0.4,
+    "stale_share_max": 0.5,
+    "version": "phase2-price-only-v1.1"
+  }
+}

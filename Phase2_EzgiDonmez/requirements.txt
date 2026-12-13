@@ -1,0 +1,6 @@
+# DS588 Phase 2. For exact versions, run `pip freeze > requirements.txt` in your environment.
+numpy
+pandas
+matplotlib
+threadpoolctl
+scipy   # only used to check the custom allocator against an independent solver

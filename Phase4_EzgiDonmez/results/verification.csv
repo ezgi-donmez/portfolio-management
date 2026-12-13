@@ -1,0 +1,6 @@
+test,status,details
+info_weight 0 reproduces v1.1,PASS,max weight difference over 13 decisions 0.0e+00
+Future data cannot change a decision,PASS,"prices x1e6 and flows, investors, fund value, dollar volume randomly rescaled after the cutoff: same weights on 29 Jun, 10 Aug, 21 Sep"
+Portfolio rules hold,PASS,"65 targets: sum 1, no negative weight, asset cap 15%, each market 20% to 50%"
+Accounting identity,PASS,max daily accounting error 8.11e-08 TRY over all runs
+Information coverage,PASS,"missing signal share on 10 Aug: TR 0.0%, US 0.0% (missing gets rank 0.5)"

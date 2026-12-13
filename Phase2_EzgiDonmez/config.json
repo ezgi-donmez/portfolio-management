@@ -1,0 +1,14 @@
+{
+  "long_weeks": 12,
+  "short_weeks": 4,
+  "assets_per_market": 6,
+  "asset_cap": 0.15,
+  "market_floor": 0.2,
+  "market_ceiling": 0.5,
+  "annual_vol_floor": 0.05,
+  "correlation_penalty": 0.25,
+  "jump_tr": 0.25,
+  "jump_us": 0.4,
+  "stale_share_max": 0.5,
+  "version": "phase2-price-only-v1.1"
+}

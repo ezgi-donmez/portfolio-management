@@ -1,0 +1,19 @@
+{
+  "competition_choice": "B_info_floor | try",
+  "rule": "highest net growth over all 13 weeks, ties to the base",
+  "base": "A_v1.1 | try",
+  "growth_all_13_weeks": {
+    "B_info_floor | try": 0.07835165187567994,
+    "B_info_floor | switch": 0.07835165187567994,
+    "C_short_2w | try": 0.07670379945864325,
+    "C_short_2w | switch": 0.07670379945864325,
+    "B_info_floor | split_70_30": 0.06975257577839367,
+    "C_short_2w | split_70_30": 0.06872062467629036,
+    "A_v1.1 | try": 0.06782204148248283,
+    "A_v1.1 | switch": 0.06782204148248283,
+    "A_v1.1 | split_70_30": 0.06140083755906511,
+    "D_buffer_9 | try": 0.060405402700802746,
+    "D_buffer_9 | switch": 0.060405402700802746,
+    "D_buffer_9 | split_70_30": 0.0547700302016747
+  }
+}

@@ -1,0 +1,6 @@
+test,status,details
+Step 3 targets respect the rules,PASS,"130 targets: sum 1, no negative weight, asset cap 15%; the algorithm part keeps each market at 20% to 50%; the sleeve only adds money market funds"
+Policy off reproduces v1.1,PASS,v1.1 through the policy simulator: 1.580982%
+No borrowing,PASS,lowest TRY cash after any rebalancing 0.00 TRY
+Accounting identity,PASS,max daily accounting error 8.11e-08 TRY
+Sleeve invests the cash,PASS,"average TRY cash: v1.1 42.7%, with sleeve 0.0%"

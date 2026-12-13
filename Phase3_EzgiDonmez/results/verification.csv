@@ -1,0 +1,14 @@
+test,status,details
+"Constant prices, no costs",PASS,"value stays 1,000,000.00 TRY and weights equal the target"
+Execution timing and currency effect,PASS,"TEFAS fund trades at the next day price (20, not 10); BYF and US ETF on Monday; a 10% USD/TRY rise adds 33,333 TRY to the US third"
+Two-day TEFAS pricing delay,PASS,with tefas_lag = 2 the fund order placed on Monday 6 July executes at the price of Wednesday 8 July; the BYF still on Monday
+Costs paid from cash,PASS,"1% BYF cost: 3,322.26 TRY, purchases scaled by 0.996678 so cash ends at -0.00"
+Accounting identity,PASS,daily value change = TR + US + currency + cash interest - costs in 40 runs (max error 8.11e-08 TRY)
+No borrowing,PASS,lowest cash after any rebalancing 0.0000 TRY
+Future data cannot change past decisions,PASS,prices randomly changed and USD/TRY x3 from 2026-08-10: same targets for 7 decisions and same daily values before that date
+Walk-forward choice uses only the past,PASS,3 choices; replacing later weekly returns with noise gives the same choices
+Buy and hold never rebalances,PASS,all 4805 trades are in the first week (2026-06-29)
+Equal-weight benchmark universe,PASS,"equal weights over the assets eligible that week (4,804 to 4,941 assets)"
+Reference portfolios,PASS,50/50 reference has exactly half in each market; money market reference holds only the cash benchmark funds
+Equal-weight variant keeps the selection,PASS,same assets and same market budgets as the Phase 2 setting; only the sizes differ
+Higher costs give lower value,PASS,"final value with costs x0 / x1 / x2: 1,024,339 / 1,015,810 / 1,007,341 TRY"

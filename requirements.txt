@@ -1,0 +1,11 @@
+# DS588 final submission. Python 3.12 or 3.13.
+# Versions used for the recorded results: numpy 2.3.5 and pandas 2.3.3 (Phase3_EzgiDonmez/results/environment.json).
+numpy>=2.2
+pandas>=2.3
+matplotlib>=3.8      # figures (Phases 2-3, report)
+scipy>=1.11          # Phase 2 only: checks the water-filling allocator against SLSQP
+threadpoolctl>=3.5   # Phases 2-3: single-threaded timing
+yfinance>=0.2.40     # Phase 1: US ETF prices and USD/TRY
+requests>=2.31       # Phase 1
+python-dotenv>=1.0   # Phase 1: download dates from .env
+jupyter              # Phase 1 notebook and Phase 2-3 notebooks

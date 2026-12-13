@@ -1,0 +1,7 @@
+# DS588 Phase 1. For exact versions, run `pip freeze > requirements.txt` in the project's environment.
+pandas
+numpy
+yfinance
+requests
+python-dotenv
+jupyter

@@ -1,0 +1,7 @@
+test,status,details
+v2 rules hold,PASS,"156 targets: sum 1, no negative weight, asset cap 15%, algorithm part 20%-50% per market, market totals 20%-80%, sleeve adds only money market funds and T-bill ETFs"
+Matches step 3,PASS,"v1.1 + TRY sleeve + band: step 3 6.7822%, step 4 6.7822%"
+Buffer has no effect at the first decision,PASS,"nothing is held yet on 29 Jun, so D equals A"
+Switch rule uses only past exchange rates,PASS,USD/TRY x3 after the 10 Aug cutoff: identical switch inputs
+No borrowing,PASS,lowest TRY cash after any rebalancing 0.00 TRY
+Accounting identity,PASS,max daily accounting error 8.11e-08 TRY

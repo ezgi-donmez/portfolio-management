@@ -1,0 +1,21 @@
+# Data from Yahoo Finance is not redistributed in this public repository (see README, "GitHub copy").
+# Rebuild it with abd_etf_download.py and phase1_preparation.ipynb in each Phase1_* folder.
+Phase1_*/Data/Raw/us/
+Phase1_*/Data/Raw/fx/
+Phase1_*/Data/Processed/fx_usdtry.csv
+Phase1_*/Data/Processed/prices_long.csv
+Phase1_*/Data/Processed/universe_prices_wide.csv
+
+# Python and editor files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,29 @@
+v1.1_price_only: targets done (0.05 s per decision)
+v2_info: targets done (0.07 s per decision)
+v2_info_weight_0.5: targets done (0.07 s per decision)
+liquidity_floor_only: targets done (0.07 s per decision)
+v2_info_plus_floor: targets done (0.07 s per decision)
+PASS info_weight 0 reproduces v1.1: max weight difference over 13 decisions 0.0e+00
+PASS Future data cannot change a decision: prices x1e6 and flows, investors, fund value, dollar volume randomly rescaled after the cutoff: same weights on 29 Jun, 10 Aug, 21 Sep
+PASS Portfolio rules hold: 65 targets: sum 1, no negative weight, asset cap 15%, each market 20% to 50%
+PASS Accounting identity: max daily accounting error 8.11e-08 TRY over all runs
+PASS Information coverage: missing signal share on 10 Aug: TR 0.0%, US 0.0% (missing gets rank 0.5)
+           portfolio  cumulative_return  annualised_volatility  max_drawdown_daily  avg_weekly_turnover  costs_pct_capital  avg_weight_cash
+     v1.1_price_only             0.0158                 0.0201             -0.0056               0.7896             0.0085           0.4266
+             v2_info             0.0218                 0.0259             -0.0136               0.8087             0.0085           0.4263
+  v2_info_weight_0.5             0.0228                 0.0219             -0.0094               0.7745             0.0079           0.4264
+liquidity_floor_only             0.0255                 0.0168             -0.0061               0.7677             0.0085           0.4241
+  v2_info_plus_floor             0.0238                 0.0215             -0.0095               0.7597             0.0073           0.4248
+ equal_weight_weekly             0.0630                 0.0598             -0.0157               0.0221             0.0028           0.0000
+        buy_and_hold             0.0644                 0.0583             -0.0151               0.0000             0.0026          -0.0000
+   money_market_only             0.0947                 0.0085              0.0000               0.0069             0.0000           0.0000
+                      TR allocation  TR selection  US allocation  US selection  Currency   Costs   total  check_total
+v2_info                     -0.0000       -0.0075        -0.0000        0.0134    0.0002 -0.0000  0.0060       0.0060
+v2_info_weight_0.5          -0.0001       -0.0066        -0.0000        0.0130    0.0001  0.0006  0.0070       0.0070
+liquidity_floor_only         0.0005        0.0009         0.0001        0.0082   -0.0001 -0.0000  0.0097       0.0097
+v2_info_plus_floor           0.0005       -0.0034         0.0002        0.0097   -0.0001  0.0012  0.0080       0.0080
+      block first_decision last_valuation  weeks  v1.1_price_only  v2_info  v2_info_weight_0.5  liquidity_floor_only  v2_info_plus_floor  equal_weight_weekly  buy_and_hold  money_market_only
+development     2026-06-29     2026-07-24      4           0.0046   0.0118              0.0112                0.0103              0.0119               0.0053        0.0056             0.0262
+     fold 1     2026-07-27     2026-08-14      3           0.0116   0.0114              0.0070                0.0112              0.0121               0.0440        0.0435             0.0224
+     fold 2     2026-08-17     2026-09-04      3           0.0014   0.0053              0.0082                0.0061              0.0017               0.0144        0.0149             0.0225
+     fold 3     2026-09-07     2026-09-25      3          -0.0017  -0.0068             -0.0037               -0.0023             -0.0021              -0.0016       -0.0005             0.0205

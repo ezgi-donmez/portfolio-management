@@ -1,0 +1,17 @@
+{
+  "project_root": "../Phase1_OOS",
+  "decisions": [
+    "2026-09-28",
+    "2026-10-05",
+    "2026-10-12",
+    "2026-10-19",
+    "2026-10-26",
+    "2026-11-02",
+    "2026-11-09",
+    "2026-11-16",
+    "2026-11-23"
+  ],
+  "data_from": "2026-07-01",
+  "data_to": "2026-11-30",
+  "frozen": "v1.1 = A_v1.1 no sleeve no band; v2.0-competition = B_info_floor | try (band 2pt, v2 limits)"
+}

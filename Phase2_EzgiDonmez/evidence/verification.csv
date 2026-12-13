@@ -1,0 +1,16 @@
+test,status,details
+Future data invariance,PASS,"Prices after the cutoff x1e6, future no-trade flags, a future-only asset: same weights"
+Non-price metadata invariance,PASS,"Added volume, category and eligible columns do not change the target"
+Price-unit invariance,PASS,Rescaling each asset by a random positive factor gives the same weights
+Water filling vs SLSQP,PASS,50 random problems; max objective gap 1.06e-12; max weight difference 1.29e-06
+Invalid allocation inputs rejected,PASS,NaN/infinite budget or cap and infeasible budgets raise errors
+Breadth boundary cases,PASS,All assets beating cash -> market 50%; none -> market 20%
+Cash hurdle,PASS,Rising assets that do not beat a higher cash return do not count as positive trend
+Limited market capacity,PASS,Two assets: market 30% (15% each); one asset: infeasible-target error
+Missing week is not filled,PASS,Removing one whole week of TR:AES makes it ineligible
+Constant prices excluded,PASS,Zero return variance cannot enter selection
+Jump after missing quote detected,PASS,A large move after a missing day is quarantined
+Flat-price days excluded,PASS,US:BWET with about two thirds flat-price days becomes ineligible
+Missing market cannot become all cash,PASS,Without US assets the function raises an error
+Input-order invariance,PASS,Reversed columns give the same assets and weights
+Weekly constraint checks,PASS,"14 weekly decisions satisfy sum, sign, asset cap and market limits"
