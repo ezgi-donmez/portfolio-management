@@ -1,5 +1,4 @@
-# DS588 Algorithmic Portfolio Management: Final Submission
-
+# DS588 Algorithmic Portfolio Management
 **Ezgi Dönmez**, MSc Data Science, Ozyegin University. DS 588 Algorithms for Data Science, December 2026.
 
 A Python tool that allocates one TRY budget each week across Turkish investment funds (TEFAS), US-listed
@@ -11,8 +10,6 @@ The full write-up is `Final_Report/DS588_Final_Report_EzgiDonmez.pdf`.
 > on 28 Sep to 27 Nov 2026 (data downloaded after the freeze) and on the calendar year 2024. The weekly
 > announcements in `Records/` are a retrospective record of the archived version on the 2026 period,
 > not live submissions.
-
-## Final submission checklist
 
 | Brief requirement | Where |
 |---|---|
